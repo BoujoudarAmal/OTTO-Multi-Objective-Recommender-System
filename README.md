@@ -149,14 +149,8 @@ flowchart LR
 ## 📁 Repository structure
 
 ```text
-otto-recommender/
-├── notebook/
-│   └── otto-boujoudaramal.ipynb   # full solution
-├── assets/
-│   └── video_thumbnail.png
-├── submission/
-│   └── submission.csv             # (optional, large)
-├── requirements.txt
+OTTO-Multi-Objective-Recommender-System/
+├── otto-boujoudaramal.ipynb   # full solution (training + inference)
 └── README.md
 ```
 
