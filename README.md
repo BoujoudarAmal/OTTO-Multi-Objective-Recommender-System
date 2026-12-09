@@ -189,7 +189,7 @@ pip install cupy-cuda12x polars numpy
 
 <div align="center">
 
-**Amal Boujoudar (Melo)** — Master WISD, Faculté des Sciences Dhar El Mahraz, Fès
+**Amal Boujoudar** — Master WISD, Faculty of Sciences Dhar El Mahraz, Fès
 Double degree with Université Sorbonne Paris Nord
 
 </div>
