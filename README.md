@@ -26,7 +26,7 @@
 <!-- Option A (recommended): drag & drop your .mp4 into the GitHub README editor — it plays inline. -->
 <!-- Option B: clickable thumbnail linking to YouTube / Drive: -->
 
-[![Watch the video](https://img.shields.io/badge/▶_Watch_the_1--min_video-Google_Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](PASTE_YOUR_DRIVE_LINK_HERE)
+[![Watch the video](https://img.shields.io/badge/▶_Watch_the_1--min_video-Google_Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1jS5STro9094wwjlDWOlY3WHxYaNedbKf/view?usp=sharing)
 
 ---
 
