@@ -13,7 +13,7 @@
 
 **Predict the next `clicks`, `carts` and `orders` of an e-commerce session — 12.9 M training sessions, 1.85 M products.**
 
-[📓 Kaggle Notebook](https://www.kaggle.com/competitions/otto-recommender-system) · [🎬 Video Walkthrough (1 min)](#-video-walkthrough) · [🏗️ Architecture](#-architecture) · [📊 Results](#-results)
+[📓 Kaggle Notebook](https://www.kaggle.com/code/amalboujoudar/otto-boujoudaramal) · [🎬 Video Walkthrough (1 min)](#-video-walkthrough) · [🏗️ Architecture](#-architecture) · [📊 Results](#-results)
 
 </div>
 
